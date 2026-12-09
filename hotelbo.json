@@ -1,15 +1,8 @@
 {
-  "version":"3.8.6.300",
-  "url":"https://github.com/machariabmw/HotelBO/releases/download/v3.8/Ray-MacHotelBOSetup3.8.6.300.exe",
+  "version":"3.8.6.400",
+  "url":"https://github.com/machariabmw/HotelBO/releases/download/v3.8/Ray-MacHotelBOSetup3.8.6.400.exe",
 
   "notes": [
-    "Includes the Department Management",
-    "Department Stock Monitoring",
-    "Department Stock Transfers",
-    "Department Sales Report Refined",
-    "Department Sales Performance per Waiter",
-    "Department Sales Performance per Sector",
-    "Department Sales by Session Getter",
-    "Get Voided Bills Report via Voids Panel"
+    "Added Multi-Branch Switcher"
   ]
 }
